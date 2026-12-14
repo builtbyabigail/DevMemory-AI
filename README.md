@@ -51,4 +51,8 @@ Created as a personal software development project.
 - Improved user interface
 - Better data management
 - More productivity features
--
+## Screenshots
+
+### DevMemory AI Dashboard
+
+![DevMemory AI Dashboard](DevMemory-Dashboard.png)
