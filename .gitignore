@@ -1,0 +1,13 @@
+# Personal Work Session Data
+sessions.txt
+sessions_backup.txt
+DevMemory_Export.txt
+
+# Python Temporary Files
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+DevMemory_GUI_Backup.py
